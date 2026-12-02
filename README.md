@@ -49,6 +49,33 @@ This repository contains the LeetCode problems for PCPH.
 | 143 | Reorder List | Linked List | Medium |
 | 876 | Middle of the Linked List | Linked List | Easy |
 
+| # | Question Topic | Problem Name | Link / Reference |
+|:---:|:---|:---|:---:|
+| 1 | Logic & Math | Palindrome Check |   |
+| 2 | Logic & Math | Reverse Integer |   |
+| 3 | Logic & Math | Power of Two |   |
+| 4 | Logic & Math | Factorial Trailing Zeroes |   |
+| 5 | Logic & Math | Happy Number |   |
+| 6 | Logic & Math | Find the Pivot Integer | LeetCode 2485 |
+| 7 | Searching & Arrays | First Element Greater Than or Equal to Target |   |
+| 8 | Searching & Arrays | Peak Element in Mountain Array |   |
+| 9 | Searching & Arrays | Minimum Element in Rotated Sorted Array |   |
+| 10 | Searching & Arrays | First Negative in Array |   |
+| 11 | Searching & Arrays | First Odd Element in Array |   |
+| 12 | Strings | Count Vowels and Consonants |   |
+| 13 | Strings | First Repeating Character |   |
+| 14 | Strings | Valid Anagram | LeetCode 242 |
+| 15 | Strings | Count Maximum Frequency Character |   |
+| 16 | Strings | Check if String is Rotation of Other |  |
+| 17 | ArrayList & Dynamic Arrays | Concatenation of Array | LeetCode 1929 |
+| 18 | ArrayList & Dynamic Arrays | Kids With the Greatest Number of Candies | LeetCode 1431 |
+| 19 | ArrayList & Dynamic Arrays | Create Target Array in the Given Order | LeetCode 1389 |
+| 20 | ArrayList & Dynamic Arrays | Count Items Matching a Rule | LeetCode 1773 |
+| 21 | ArrayList & Dynamic Arrays | Maximum Number of Words Found in Sentences | LeetCode 2114 |
+| 22 | ArrayList & Dynamic Arrays | Shuffle the Array | LeetCode 1470 |
+| 23 | ArrayList & Dynamic Arrays | Count Pairs Whose Sum is Less than Target | LeetCode 2824 |
+| 24 | ArrayList & Dynamic Arrays | Number of Employees Who Met the Target | LeetCode 2798 |
+
 ## Stack
 
 | Topic/Problem No. | Topic/Problem Name | Primary Technique | Difficulty |
